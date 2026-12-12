@@ -1,13 +1,19 @@
-# I Clicked Later
+# i-clicked-later
 
-Entry for the make.fun bounty "Restart Required to Update (the honest one)".
+[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ninahamdah/i-clicked-later/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ninahamdah/i-clicked-later/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![Python](https://img.shields.io/badge/python-3.x-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+**I Clicked Later** — one brutally honest "Restart required" line,
+slot-2 revision grind: two days of Later, vows vanished, a bride
+wed to a loading spinner, a frozen priest, a dead organ, then cake,
+moving in, and a Sunday restart answered with one more Later.
 
-Run `python3 main.py`; it writes the entry text to `/output/entry.txt`.
+`main.py` writes the single line (176 characters, limit 199)
+to `/output/entry.txt`.
 
-The entry, in full:
+## Run it
 
-> Mon Later. Tue Later. Wed my vows vanished. Thu my bride said 'I do' to a spinner; priest froze, organ died. Fri it wanted cake. Sat it moved in. Sun: restart. I clicked Later.
+```sh
+python3 main.py && cat /output/entry.txt
+```
